@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/oracledb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([3988130](https://github.com/CoCreateJS/oracledb/commit/3988130ee95da336ce298084a3ca780f50f60892))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([1c78668](https://github.com/CoCreateJS/oracledb/commit/1c78668ff2f4709196d8411e4b232401aeffa6b6))
+* update server dependencies and database behavior ([b18703a](https://github.com/CoCreateJS/oracledb/commit/b18703abab9d3a6e1fb1682dbdf6190223dd9fd5))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/oracledb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
