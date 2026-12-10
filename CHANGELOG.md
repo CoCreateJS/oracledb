@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/oracledb/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([4e3faf8](https://github.com/CoCreateJS/oracledb/commit/4e3faf842c1381420add6db4beb37763fd327b5e))
+
 # [3.0.0](https://github.com/CoCreateJS/oracledb/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
